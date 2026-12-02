@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Addie",
+      "hasCanvas": false,
+      "bodyTextLen": 170,
+      "bodyTextHash": "e7c09f981082addf04293eaea65978f7460663336765053b5dfff7229775bb17",
+      "bodyTextPrefix": "NORTH VERMILION PATRIOTS Addie Wednesday, Oct 7 0 clean · 0 drop",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Addie",
+      "hasCanvas": false,
+      "bodyTextLen": 170,
+      "bodyTextHash": "e7c09f981082addf04293eaea65978f7460663336765053b5dfff7229775bb17",
+      "bodyTextPrefix": "NORTH VERMILION PATRIOTS Addie Wednesday, Oct 7 0 clean · 0 drop",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
